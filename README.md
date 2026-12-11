@@ -14,11 +14,11 @@
 
 ---
 
-### 👋 About
+### About
 
 ```js
 const catbyte = {
-  based_in: "Thailand 🇹🇭",
+  based_in: "Thailand",
   builds: [
     "Business websites", "Web applications",
     "POS & booking systems", "Dashboards & APIs", "Automation bots",
@@ -28,25 +28,25 @@ const catbyte = {
 };
 ```
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,nodejs,express,php,python&perline=9" alt="Languages and frameworks"><br><br>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,cloudflare,vercel,git,github,vscode,selenium&perline=8" alt="Data, hosting and tools">
 </p>
 
-### 🚀 Featured Work
+### Featured Work
 
 | Project | What it does | Live |
 |---|---|---|
-| 💊 **Medicine Reminder** | PWA reminding daily doses — today's medicines, taken / skipped, history | [open ↗](https://medicine-reminder-pwa.vercel.app/) |
-| 📲 **QR Attend** | Class attendance with QR, student-ID / e-mail sign-in | [open ↗](https://qr-attend-six.vercel.app/) |
-| 🧮 **Math by Kru On** | Maths game platform — teachers build questions, students score instantly | [open ↗](https://math-by-kru-on.pages.dev/) |
-| 🍪 **4Sholly!** | Game-service shop with order tracking by Order ID | [open ↗](https://4sholly.pages.dev/) |
-| 🛒 **CATBYTE Shop Systems** | Ready-made shop systems for monthly rental | [open ↗](https://catbyte-shop-systems.vercel.app/) |
-| 🔌 **3-input logic circuit** | Schematic → CMOS layout → LTspice simulation (Electric VLSI) | [details ↗](https://catbyte-website.pages.dev/project-logic.html) |
+| **Medicine Reminder** | PWA reminding daily doses — today's medicines, taken / skipped, history | [open ↗](https://medicine-reminder-pwa.vercel.app/) |
+| **QR Attend** | Class attendance with QR, student-ID / e-mail sign-in | [open ↗](https://qr-attend-six.vercel.app/) |
+| **Math by Kru On** | Maths game platform — teachers build questions, students score instantly | [open ↗](https://math-by-kru-on.pages.dev/) |
+| **4Sholly!** | Game-service shop with order tracking by Order ID | [open ↗](https://4sholly.pages.dev/) |
+| **CATBYTE Shop Systems** | Ready-made shop systems for monthly rental | [open ↗](https://catbyte-shop-systems.vercel.app/) |
+| **3-input logic circuit** | Schematic → CMOS layout → LTspice simulation (Electric VLSI) | [details ↗](https://catbyte-website.pages.dev/project-logic.html) |
 
 <p align="center"><a href="https://catbyte-website.pages.dev/projects.html"><b>→ See all work on catbyte-website.pages.dev</b></a></p>
 
 ---
-<p align="center"><sub>💬 Need a website or a system for your business? Message <b>LINE: _.stwcs</b></sub></p>
+<p align="center"><sub>Need a website or a system for your business? Message <b>LINE: _.stwcs</b></sub></p>

@@ -43,7 +43,7 @@
     <text x="245" y="25" text-anchor="middle" class="mono" font-size="13" fill="#5b6690">~/catbyte</text>
     <g class="mono" font-size="16">
       <text x="22" y="66" class="line l1"><tspan fill="#28c840">$</tspan><tspan fill="#e5e7eb"> whoami</tspan></text>
-      <text x="22" y="92" class="line l2" fill="#8ab4ff">developer · Thailand 🇹🇭</text>
+      <text x="22" y="92" class="line l2" fill="#8ab4ff">developer · Thailand</text>
       <text x="22" y="126" class="line l3"><tspan fill="#28c840">$</tspan><tspan fill="#e5e7eb"> cat stack.txt</tspan></text>
       <text x="22" y="152" class="line l4" fill="#fbbf24">JS · Node · PHP · Python · SQL</text>
       <text x="22" y="184" class="line l4"><tspan fill="#28c840">$</tspan><tspan fill="#e5e7eb"> </tspan><tspan class="cursor" fill="#e5e7eb">▋</tspan></text>
