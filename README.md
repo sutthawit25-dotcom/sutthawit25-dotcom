@@ -3,50 +3,45 @@
 </p>
 
 <p align="center">
-  <a href="https://catbyte-website.pages.dev/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=8AB4FF&center=true&vCenter=true&width=620&lines=%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B3%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C+%26+%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B3%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88;Web+Apps+%C2%B7+PWA+%C2%B7+Dashboards+%C2%B7+Automation;From+idea+to+live+in+production" alt="Typing intro"></a>
+  <a href="https://catbyte-website.pages.dev/"><img src="https://img.shields.io/badge/Website-catbyte--website.pages.dev-1d4ed8?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://line.me/ti/p/~_.stwcs"><img src="https://img.shields.io/badge/LINE-_.stwcs-06C755?style=flat-square&logo=line&logoColor=white" alt="LINE"></a>
+  <a href="https://fastwork.co/user/sutthawit25"><img src="https://img.shields.io/badge/Fastwork-Profile-ff6b00?style=flat-square" alt="Fastwork"></a>
 </p>
 
-<p align="center">
-  <a href="https://catbyte-website.pages.dev/"><img src="https://img.shields.io/badge/Website-catbyte-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://line.me/ti/p/~_.stwcs"><img src="https://img.shields.io/badge/LINE-_.stwcs-06C755?style=for-the-badge&logo=line&logoColor=white" alt="LINE"></a>
-  <a href="https://fastwork.co/user/sutthawit25"><img src="https://img.shields.io/badge/Fastwork-Reviews-ff6b00?style=for-the-badge" alt="Fastwork"></a>
+## About
+
+CATBYTE รับพัฒนาเว็บไซต์ เว็บแอปพลิเคชัน และระบบสำหรับธุรกิจ ตั้งแต่ร้านค้าขนาดเล็กไปจนถึงระบบที่ใช้ภายในองค์กรและสถานศึกษา โดยเน้นงานที่ใช้งานได้จริง ดูแลต่อได้ง่าย และรองรับทุกอุปกรณ์
+
+CATBYTE builds websites, web applications and business systems for shops, schools and companies, with a focus on software that is used every day and easy to maintain.
+
+## Services
+
+- **Business websites** — fast, responsive company and shop websites
+- **Web applications** — internal tools and customer-facing apps, including PWA
+- **Business systems** — POS, booking, order tracking and inventory
+- **Dashboards & integrations** — reports, REST APIs, webhooks, LINE and payment APIs
+- **Automation** — reducing manual work with scripts and workflow bots
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,nodejs,express,php,python" alt="Languages and frameworks"><br>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,cloudflare,vercel,git,github,vscode,selenium" alt="Data, hosting and tools">
 </p>
 
----
+## Selected Work
 
-### About
-
-```js
-const catbyte = {
-  based_in: "Thailand",
-  builds: [
-    "Business websites", "Web applications",
-    "POS & booking systems", "Dashboards & APIs", "Automation bots",
-  ],
-  focus:    "real systems that clients use every day",
-  contact:  "LINE: _.stwcs",
-};
-```
-
-### Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,nodejs,express,php,python&perline=9" alt="Languages and frameworks"><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,cloudflare,vercel,git,github,vscode,selenium&perline=8" alt="Data, hosting and tools">
-</p>
-
-### Featured Work
-
-| Project | What it does | Live |
+| Project | Description | Link |
 |---|---|---|
-| **Medicine Reminder** | PWA reminding daily doses — today's medicines, taken / skipped, history | [open ↗](https://medicine-reminder-pwa.vercel.app/) |
-| **QR Attend** | Class attendance with QR, student-ID / e-mail sign-in | [open ↗](https://qr-attend-six.vercel.app/) |
-| **Math by Kru On** | Maths game platform — teachers build questions, students score instantly | [open ↗](https://math-by-kru-on.pages.dev/) |
-| **4Sholly!** | Game-service shop with order tracking by Order ID | [open ↗](https://4sholly.pages.dev/) |
-| **CATBYTE Shop Systems** | Ready-made shop systems for monthly rental | [open ↗](https://catbyte-shop-systems.vercel.app/) |
-| **3-input logic circuit** | Schematic → CMOS layout → LTspice simulation (Electric VLSI) | [details ↗](https://catbyte-website.pages.dev/project-logic.html) |
+| **Medicine Reminder** | PWA for daily medication reminders, with dose tracking and history | [View](https://medicine-reminder-pwa.vercel.app/) |
+| **QR Attend** | Class attendance system using QR, with student-ID or e-mail sign-in | [View](https://qr-attend-six.vercel.app/) |
+| **Math by Kru On** | Maths game platform where teachers create questions and track scores | [View](https://math-by-kru-on.pages.dev/) |
+| **4Sholly!** | Service website with order tracking by Order ID | [View](https://4sholly.pages.dev/) |
+| **CATBYTE Shop Systems** | Ready-made shop systems offered on monthly rental | [View](https://catbyte-shop-systems.vercel.app/) |
+| **3-Input Logic Circuit** | Schematic, CMOS layout and LTspice simulation in Electric VLSI | [Details](https://catbyte-website.pages.dev/project-logic.html) |
 
-<p align="center"><a href="https://catbyte-website.pages.dev/projects.html"><b>→ See all work on catbyte-website.pages.dev</b></a></p>
+Full portfolio: [catbyte-website.pages.dev/projects](https://catbyte-website.pages.dev/projects.html)
 
----
-<p align="center"><sub>Need a website or a system for your business? Message <b>LINE: _.stwcs</b></sub></p>
+## Contact
+
+For project enquiries, please contact **LINE: _.stwcs** or visit [catbyte-website.pages.dev](https://catbyte-website.pages.dev/).
